@@ -1,9 +1,9 @@
 version: '3'
 services:
   hl7_validator_service:
-    image: infernocommunity/inferno-resource-validator
+    image: infernocommunity/inferno-resource-validator:1.0.81
     restart: on-failure
-    mem_limit: 6g   
+    mem_limit: 6g
     environment:
       # Defines how long validator sessions last if unused, in minutes:
       # Negative values mean sessions never expire, 0 means sessions immediately expire
@@ -11,6 +11,7 @@ services:
       JAVA_TOOL_OPTIONS: -Xmx4g
     volumes:
       - ./data/igs:/app/igs
+      - ./data/logs:/app/logs
       # To let the service share your local FHIR package cache,
       # uncomment the below line
       # - ~/.fhir:/home/ktor/.fhir
