@@ -7177,11 +7177,7 @@
         "type": "warning"
       },
       {
-        "message": "Coverage/045cd87a-9f41-4d7f-8eab-2be79ef8ecb3: Coverage.type.coding[0].code: [7d14ddee-ff7c-460c-886c-9854ed598ad8]: A usable code system with URL https://nahdo.org/sopt|1.0.1 could not be resolved.; X-Request-Id: d231fbc2-6ba0-4609-bf1a-8069691c1563",
-        "type": "info"
-      },
-      {
-        "message": "Coverage/045cd87a-9f41-4d7f-8eab-2be79ef8ecb3: Coverage.type: None of the codings provided are in the value set 'Payer Type' (http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.114222.4.11.3591|20221118), and a coding SHALL come from this value set unless it has no suitable code (note that the validator cannot judge what is suitable) (codes = https://nahdo.org/sopt#3712, http://terminology.hl7.org/CodeSystem/v3-ActCode#PPO)",
+        "message": "Coverage/045cd87a-9f41-4d7f-8eab-2be79ef8ecb3: Coverage.type.coding[0].system: A definition for CodeSystem 'https://nahdo.org/sopt' could not be found, so the code cannot be validated",
         "type": "warning"
       },
       {
